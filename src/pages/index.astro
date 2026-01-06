@@ -1,16 +1,92 @@
 ---
-
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Navbar from "../components/Navbar.astro";
+import Footer from "../components/Footer.astro";
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<BaseLayout
+  title="Infinity Global Trading | IT, IoT & Industrial Solutions"
+  description="Infinity Global Trading delivers IT, IoT, AI, Cyber Security, HVAC and Industrial Automation solutions in Saudi Arabia."
+>
+  <Navbar />
+
+  <main class="pt-16">
+
+    <!-- Hero Section -->
+    <section class="bg-slate-900 text-white py-24">
+      <div class="max-w-7xl mx-auto px-6">
+        <h1 class="text-4xl md:text-5xl font-bold leading-tight">
+          Smart Technology Solutions<br />
+          for a Connected Future
+        </h1>
+        <p class="mt-6 max-w-2xl text-lg text-gray-300">
+          Infinity Global Trading delivers advanced IT, IoT, AI, Cyber Security,
+          HVAC and Industrial Automation solutions tailored for modern businesses.
+        </p>
+      </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="py-20 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-6">
+        <h2 class="text-3xl font-bold text-center mb-12">
+          What We Do
+        </h2>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+         <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+
+            <h3 class="font-semibold text-lg mb-2">IT & IT Enabled Services</h3>
+            <p class="text-sm text-gray-600">
+              IT infrastructure, hardware, support, security implementation and monitoring.
+            </p>
+          </div>
+
+          <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+
+            <h3 class="font-semibold text-lg mb-2">IoT & Smart Solutions</h3>
+            <p class="text-sm text-gray-600">
+              Smart sensors, gateways, monitoring platforms and predictive maintenance.
+            </p>
+          </div>
+
+          <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+
+            <h3 class="font-semibold text-lg mb-2">Artificial Intelligence</h3>
+            <p class="text-sm text-gray-600">
+              AI agents, chatbots, voice assistants and AI strategy consulting.
+            </p>
+          </div>
+
+          <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+
+            <h3 class="font-semibold text-lg mb-2">Cyber Security</h3>
+            <p class="text-sm text-gray-600">
+              Security audits, compliance, governance and digital asset protection.
+            </p>
+          </div>
+
+          <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+
+            <h3 class="font-semibold text-lg mb-2">HVAC Solutions</h3>
+            <p class="text-sm text-gray-600">
+              Commercial and industrial HVAC systems and smart controls.
+            </p>
+          </div>
+
+          <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+
+            <h3 class="font-semibold text-lg mb-2">Industrial Automation</h3>
+            <p class="text-sm text-gray-600">
+              PLCs, sensors, drives and automation solutions.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <Footer/>
+</BaseLayout>

@@ -1,0 +1,96 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Navbar from "../components/Navbar.astro";
+import Footer from "../components/Footer.astro";
+---
+
+<BaseLayout title="Contact | Infinity Global Trading">
+  <Navbar />
+
+  <section class="max-w-3xl mx-auto px-6 py-12">
+    <h1 class="text-3xl font-bold mb-6">Contact Us</h1>
+
+    <form
+      class="space-y-4"
+      onsubmit="event.preventDefault();"
+    >
+
+      <input
+        type="text"
+        name="name"
+        placeholder="Your Name"
+        class="w-full border p-3 rounded"
+        required
+      />
+
+      <input
+        type="email"
+        name="email"
+        placeholder="Your Email"
+        class="w-full border p-3 rounded"
+        required
+      />
+
+      <textarea
+        name="message"
+        placeholder="Your Message"
+        class="w-full border p-3 rounded"
+        rows="4"
+        required
+      ></textarea>
+
+      <div class="flex flex-col sm:flex-row gap-4 pt-4">
+
+        <!-- WHATSAPP -->
+        <button
+          type="button"
+          onclick="
+            const form = this.closest('form');
+            const name = form.name.value;
+            const email = form.email.value;
+            const message = form.message.value;
+
+            const text =
+              `Hello Infinity Global Trading,%0A%0A` +
+              `Name: ${name}%0A` +
+              `Email: ${email}%0A` +
+              `Message: ${message}`;
+
+            window.open(
+              `https://wa.me/9633464937?text=${text}`,
+              '_blank'
+            );
+          "
+          class="bg-green-600 text-white px-6 py-3 rounded hover:bg-green-700 transition"
+        >
+          Send via WhatsApp
+        </button>
+
+        <!-- EMAIL -->
+        <button
+          type="button"
+          onclick="
+            const form = this.closest('form');
+            const name = form.name.value;
+            const email = form.email.value;
+            const message = form.message.value;
+
+            const subject = encodeURIComponent('Service Enquiry');
+            const body = encodeURIComponent(
+              `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`
+            );
+
+            window.location.href =
+              `mailto:sales@infinityglobaltrading.com?subject=${subject}&body=${body}`;
+          "
+          class="bg-slate-900 text-white px-6 py-3 rounded hover:bg-slate-800 transition"
+        >
+          Send via Email
+        </button>
+
+      </div>
+
+    </form>
+  </section>
+  <Footer/>
+</BaseLayout>

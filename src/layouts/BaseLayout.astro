@@ -1,0 +1,36 @@
+---
+import "../styles/global.css";
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = "Infinity Global Trading",
+  description = "Infinity Global Trading provides IT, IoT, AI, HVAC, Industrial Automation and Cyber Security solutions in Saudi Arabia."
+} = Astro.props;
+---
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Basic -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- SEO -->
+    <title>{title}</title>
+    <meta name="description" content={description} />
+
+    <!-- Favicon (placeholder for now) -->
+    <link rel="icon" type="image/png" href="/inifity.png" />
+
+  </head>
+
+  <body class="bg-white text-gray-800 antialiased">
+     <main class="pt-16">
+    <slot />
+  </main>
+  </body>
+</html>
